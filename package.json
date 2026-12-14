@@ -1,0 +1,33 @@
+{
+  "name": "nano-shield",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js security middleware, SSRF/prototype-pollution guard, and static vulnerability scanner.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./middleware": "./src/middleware.js",
+    "./guards": "./src/guards.js",
+    "./scanner": "./src/scanner.js"
+  },
+  "bin": {
+    "nano-shield": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "scan": "node ./bin/cli.js --scan ."
+  },
+  "keywords": [
+    "security",
+    "zero-dependency",
+    "ssrf",
+    "xss",
+    "prototype-pollution",
+    "sast",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
